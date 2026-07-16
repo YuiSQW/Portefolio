@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" rx="12" fill="#0a0e17"/>
+<line x1="32.00" y1="58.00" x2="32.00" y2="43.00" stroke="hsl(212,14%,32%)" stroke-width="3.85" stroke-linecap="round"/>
+<line x1="32.00" y1="43.00" x2="27.31" y2="33.27" stroke="hsl(210,17%,38%)" stroke-width="3.30" stroke-linecap="round"/>
+<line x1="27.31" y1="33.27" x2="21.23" y2="28.42" stroke="hsl(207,21%,43%)" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="21.23" y1="28.42" x2="15.78" y2="27.18" stroke="hsl(205,24%,49%)" stroke-width="2.20" stroke-linecap="round"/>
+<line x1="15.78" y1="27.18" x2="11.85" y2="28.07" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="11.85" y1="28.07" x2="9.58" y2="29.88" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="11.85" y1="28.07" x2="8.98" y2="27.62" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="15.78" y1="27.18" x2="12.46" y2="24.88" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="12.46" y1="24.88" x2="9.60" y2="24.43" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="12.46" y1="24.88" x2="10.86" y2="22.46" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="21.23" y1="28.42" x2="18.47" y2="23.55" stroke="hsl(205,24%,49%)" stroke-width="2.20" stroke-linecap="round"/>
+<line x1="18.47" y1="23.55" x2="15.16" y2="21.26" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="15.16" y1="21.26" x2="12.29" y2="20.80" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="15.16" y1="21.26" x2="13.56" y2="18.83" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="18.47" y1="23.55" x2="17.93" y2="19.56" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="17.93" y1="19.56" x2="16.33" y2="17.14" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="17.93" y1="19.56" x2="18.64" y2="16.74" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="27.31" y1="33.27" x2="26.79" y2="25.51" stroke="hsl(207,21%,43%)" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="26.79" y1="25.51" x2="24.03" y2="20.64" stroke="hsl(205,24%,49%)" stroke-width="2.20" stroke-linecap="round"/>
+<line x1="24.03" y1="20.64" x2="20.71" y2="18.35" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="20.71" y1="18.35" x2="17.85" y2="17.89" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="20.71" y1="18.35" x2="19.12" y2="15.92" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="24.03" y1="20.64" x2="23.49" y2="16.65" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="23.49" y1="16.65" x2="21.89" y2="14.22" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="23.49" y1="16.65" x2="24.20" y2="13.83" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="26.79" y1="25.51" x2="28.52" y2="20.19" stroke="hsl(205,24%,49%)" stroke-width="2.20" stroke-linecap="round"/>
+<line x1="28.52" y1="20.19" x2="27.98" y2="16.19" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="27.98" y1="16.19" x2="26.38" y2="13.77" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="27.98" y1="16.19" x2="28.69" y2="13.38" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="28.52" y1="20.19" x2="31.10" y2="17.09" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="31.10" y1="17.09" x2="31.81" y2="14.28" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="31.10" y1="17.09" x2="33.66" y2="15.72" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="32.00" y1="43.00" x2="36.02" y2="32.98" stroke="hsl(210,17%,38%)" stroke-width="3.30" stroke-linecap="round"/>
+<line x1="36.02" y1="32.98" x2="35.50" y2="25.22" stroke="hsl(207,21%,43%)" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="35.50" y1="25.22" x2="32.73" y2="20.35" stroke="hsl(205,24%,49%)" stroke-width="2.20" stroke-linecap="round"/>
+<line x1="32.73" y1="20.35" x2="29.42" y2="18.05" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="29.42" y1="18.05" x2="26.55" y2="17.60" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="29.42" y1="18.05" x2="27.82" y2="15.63" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="32.73" y1="20.35" x2="32.19" y2="16.35" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="32.19" y1="16.35" x2="30.59" y2="13.93" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="32.19" y1="16.35" x2="32.90" y2="13.54" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="35.50" y1="25.22" x2="37.23" y2="19.89" stroke="hsl(205,24%,49%)" stroke-width="2.20" stroke-linecap="round"/>
+<line x1="37.23" y1="19.89" x2="36.69" y2="15.90" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="36.69" y1="15.90" x2="35.09" y2="13.48" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="36.69" y1="15.90" x2="37.40" y2="13.08" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="37.23" y1="19.89" x2="39.81" y2="16.80" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="39.81" y1="16.80" x2="40.52" y2="13.98" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="39.81" y1="16.80" x2="42.37" y2="15.42" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="36.02" y1="32.98" x2="41.39" y2="27.36" stroke="hsl(207,21%,43%)" stroke-width="2.75" stroke-linecap="round"/>
+<line x1="41.39" y1="27.36" x2="43.12" y2="22.03" stroke="hsl(205,24%,49%)" stroke-width="2.20" stroke-linecap="round"/>
+<line x1="43.12" y1="22.03" x2="42.58" y2="18.04" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="42.58" y1="18.04" x2="40.98" y2="15.61" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="42.58" y1="18.04" x2="43.29" y2="15.22" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="43.12" y1="22.03" x2="45.71" y2="18.94" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="45.71" y1="18.94" x2="46.42" y2="16.12" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="45.71" y1="18.94" x2="48.26" y2="17.56" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="41.39" y1="27.36" x2="46.49" y2="25.04" stroke="hsl(205,24%,49%)" stroke-width="2.20" stroke-linecap="round"/>
+<line x1="46.49" y1="25.04" x2="49.08" y2="21.95" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="49.08" y1="21.95" x2="49.78" y2="19.13" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="49.08" y1="21.95" x2="51.63" y2="20.57" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="46.49" y1="25.04" x2="50.52" y2="24.86" stroke="hsl(202,28%,55%)" stroke-width="1.65" stroke-linecap="round"/>
+<line x1="50.52" y1="24.86" x2="53.07" y2="23.48" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="50.52" y1="24.86" x2="53.26" y2="25.82" stroke="hsl(200,31%,61%)" stroke-width="1.10" stroke-linecap="round"/>
+<circle cx="9.58" cy="29.88" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="8.98" cy="27.62" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="9.60" cy="24.43" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="10.86" cy="22.46" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="12.29" cy="20.80" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="13.56" cy="18.83" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="16.33" cy="17.14" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="18.64" cy="16.74" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="17.85" cy="17.89" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="19.12" cy="15.92" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="21.89" cy="14.22" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="24.20" cy="13.83" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="26.38" cy="13.77" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="28.69" cy="13.38" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="31.81" cy="14.28" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="33.66" cy="15.72" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="26.55" cy="17.60" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="27.82" cy="15.63" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="30.59" cy="13.93" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="32.90" cy="13.54" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="35.09" cy="13.48" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="37.40" cy="13.08" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="40.52" cy="13.98" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="42.37" cy="15.42" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="40.98" cy="15.61" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="43.29" cy="15.22" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="46.42" cy="16.12" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="48.26" cy="17.56" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="49.78" cy="19.13" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="51.63" cy="20.57" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="53.07" cy="23.48" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+<circle cx="53.26" cy="25.82" r="0.9" fill="hsl(200,60%,88%)" opacity="0.5"/>
+</svg>

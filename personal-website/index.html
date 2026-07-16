@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Yulia Waarsenburg — Computer Science & Engineering student at TU Delft. Full-stack developer." />
+    <title>Yulia Waarsenburg — Software Engineer</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon-summer.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="grid-overlay" aria-hidden="true"></div>
+
+    <nav class="nav">
+      <span class="nav-logo mono">yw<span class="accent">/</span></span>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+<!--        <a href="#playground">Playground</a>-->
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <canvas id="fractal-canvas" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <p class="mono hero-kicker">// hello, world</p>
+        <h1>Yulia Waarsenburg</h1>
+        <p class="hero-sub">
+          Computer Science &amp; Engineering student at
+          <span class="accent">TU Delft</span>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">View my work</a>
+          <a class="btn btn-ghost" href="/cv.pdf" download="Yulia-Waarsenburg-CV.pdf">Download CV</a>
+        </div>
+      </div>
+      <div class="scroll-hint mono" aria-hidden="true">scroll ▾</div>
+    </header>
+
+    <main>
+      <section id="about" class="section">
+        <h2><span class="mono section-index">01.</span> About</h2>
+        <div class="about-grid">
+        <p>
+          I'm a Computer Science &amp; Engineering graduate, currently working as a software engineer.
+          My education provided a strong foundation in programming, software development, and problem-solving,
+          which I now apply to building practical, real-world solutions in a professional environment.
+        </p>
+
+        <p>
+          I've worked full-stack in industry teams, owned projects throughout the entire development cycle,
+          and I enjoy the moments where good design makes complex systems feel simple.
+          Like a fractal tree: a few clear rules, applied consistently, growing into something intricate.
+        </p>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <h2><span class="mono section-index">02.</span> Experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="mono timeline-date">Apr 2024 — Present</div>
+            <div class="timeline-body">
+              <h3>Student Programmer <span class="accent">@ TWD</span></h3>
+              <ul>
+                <li>Contributed as a member of the business automation team, working full-stack.</li>
+                <li>Took ownership of individual projects through the whole development cycle.</li>
+                <li>Proposed, presented, and implemented an Apache Airflow + Docker scheduler to replace cron-managed jobs, deployed on Microsoft Azure.</li>
+              </ul>
+            </div>
+          </article>
+
+
+          <article class="timeline-item">
+            <div class="mono timeline-date">Jul 2025 — Aug 2025</div>
+            <div class="timeline-body">
+              <h3>Junior Software Engineer Intern <span class="accent">@ Booking.com</span></h3>
+              <ul>
+                <li>Built a full-stack Stripe payment tool to manage account details and view payment information.</li>
+                <li>Worked with Git, Spring Boot, PostgreSQL, React, Spark, and HTML/CSS.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="mono timeline-date">Internship</div>
+            <div class="timeline-body">
+              <h3>Software Engineer Intern <span class="accent">@ Netcompany</span></h3>
+              <ul>
+                <li>In a team of 5, designed a plug-and-play document-based chatbot solution with an admin panel for context management and a secure, scalable backend.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="mono timeline-date">2020 — Present</div>
+            <div class="timeline-body">
+              <h3>Tutor <span class="accent">@ Bijles aan huis / Superprof</span></h3>
+              <ul>
+                <li>Tutoring students of different years and levels in Physics, Maths, and Chemistry, plus homework support.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h2><span class="mono section-index">03.</span> Projects</h2>
+        <div class="projects-grid">
+
+
+          <article class="card">
+            <h3>Stripe Payment Tool</h3>
+            <p>
+              Full-stack application to manage Stripe account details and view
+              payment information, built during my internship at Booking.com.
+            </p>
+            <div class="mono tags">Spring Boot · PostgreSQL · React</div>
+          </article>
+
+          <article class="card">
+            <h3>Document-Based Chatbot</h3>
+            <p>
+              Plug-and-play chatbot solution with an admin panel for context
+              management and a secure, scalable backend, built in a team of 5.
+            </p>
+            <div class="mono tags">Team project · Backend · Security</div>
+          </article>
+
+          <article class="card">
+            <h3>BookMania — User Microservice</h3>
+            <p>
+              Developed the User Microservice for the Software Engineering Methods
+              course, strengthening skills in architecture and design patterns.
+            </p>
+            <div class="mono tags">DDD · Software Architecture · Microservices</div>
+          </article>
+
+          <article class="card">
+            <h3>Talio — Task Organizer</h3>
+            <p>
+              Task list organizer built in a project team. Managed timelines and
+              deadlines and chaired progress meetings.
+            </p>
+            <div class="mono tags">Spring Boot · JavaFX · Mockito · Git</div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <h2><span class="mono section-index">04.</span> Skills</h2>
+        <div class="skills-grid">
+          <div>
+            <h3 class="mono skills-label">languages</h3>
+            <ul class="pill-list">
+              <li>Java</li>
+              <li>Scala</li>
+              <li>Python</li>
+              <li>TypeScript</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="mono skills-label">tools &amp; frameworks</h3>
+            <ul class="pill-list">
+              <li>Spring Boot</li>
+              <li>React</li>
+              <li>PostgreSQL</li>
+              <li>Docker</li>
+              <li>Apache Airflow</li>
+              <li>Microsoft Azure</li>
+              <li>Spark</li>
+              <li>Git</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="mono skills-label">practices</h3>
+            <ul class="pill-list">
+              <li>Project Management</li>
+              <li>Domain-Driven Design</li>
+              <li>Software Architecture</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <h2><span class="mono section-index">05.</span> Education</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="mono timeline-date">Sep 2022 — Sep 2026</div>
+            <div class="timeline-body">
+              <h3>BSc Computer Science &amp; Engineering</h3>
+              <p class="muted">Delft University of Technology</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="mono timeline-date">Sep 2025 — Jan 2026</div>
+            <div class="timeline-body">
+              <h3>Minor Abroad — Computer Science</h3>
+              <p class="muted">KTH Royal Institute of Technology, Stockholm</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+<!--      <section id="playground" class="section">-->
+<!--        <h2><span class="mono section-index">06.</span> Playground</h2>-->
+<!--        <p class="playground-lead">-->
+<!--          Every tree on this site is grown from three rules: how wide the-->
+<!--          branches fork, how many times they split, and how quickly they-->
+<!--          shrink. Try changing the rules.-->
+<!--        </p>-->
+<!--        <div class="playground-grid">-->
+<!--          <div class="playground-canvas-panel">-->
+<!--            <canvas id="playground-canvas"></canvas>-->
+<!--          </div>-->
+<!--          <div class="playground-controls">-->
+<!--            <label class="pg-control">-->
+<!--              <span class="mono pg-label">branch_angle <span class="accent" id="pg-angle-value">26°</span></span>-->
+<!--              <input type="range" id="pg-angle" min="5" max="60" step="1" value="26" />-->
+<!--            </label>-->
+<!--            <label class="pg-control">-->
+<!--              <span class="mono pg-label">recursion_depth <span class="accent" id="pg-depth-value">10</span></span>-->
+<!--              <input type="range" id="pg-depth" min="4" max="12" step="1" value="10" />-->
+<!--            </label>-->
+<!--            <label class="pg-control">-->
+<!--              <span class="mono pg-label">length_ratio <span class="accent" id="pg-ratio-value">0.72</span></span>-->
+<!--              <input type="range" id="pg-ratio" min="0.50" max="0.85" step="0.01" value="0.72" />-->
+<!--            </label>-->
+<!--            <p class="mono pg-hint">// a few clear rules, applied recursively</p>-->
+<!--          </div>-->
+<!--        </div>-->
+<!--      </section>-->
+
+      <section id="contact" class="section section-contact">
+        <h2><span class="mono section-index">07.</span> Contact</h2>
+        <p class="contact-lead">
+          I'm always open to interesting projects and opportunities.
+        </p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:yusunqiao@gmail.com">yusunqiao@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/YuiSQW" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="/cv.pdf" download="Yulia-Waarsenburg-CV.pdf">Download CV</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer mono">
+      <span>© 2026 Yulia Waarsenburg</span>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
